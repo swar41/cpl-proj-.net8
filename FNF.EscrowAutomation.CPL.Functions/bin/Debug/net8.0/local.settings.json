@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    
+    "SpsService__BaseUrl": "https://localhost",
+    "AgentTraxService__BaseUrl": "https://localhost",
+    "SmartViewService__BaseUrl": "https://localhost",
+    "AgentTrax__ClientId": "",
+    "AgentTrax__SecretKey": "",
+    "AgentTrax__ServiceAccount": ""
+  }
+}

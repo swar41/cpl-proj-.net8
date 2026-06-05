@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "yTjt32w6ZiI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\6152774\\Desktop\\CPL POC\\FNF.EscrowAutomation.CPL (NET 8)\\FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\6152774\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\6152774\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.0\\microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\6152774\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.0\\system.diagnostics.diagnosticsource.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

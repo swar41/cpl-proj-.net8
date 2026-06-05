@@ -1,0 +1,29 @@
+{
+  "version": "2.0",
+  
+  "logging": {
+    "applicationInsights": {
+      "samplingSettings": {
+        "isEnabled": true,
+        "excludedTypes": "Request"
+      },
+      "enableLiveMetricsFilters": true
+    },
+    "logLevel": {
+      "default": "Information",
+      "Function": "Information",
+      "Host.Results": "Information"
+    }
+  },
+  "extensions": {
+    "serviceBus": {
+      "prefetchCount": 10,
+      "maxConcurrentCalls": 16,
+      "maxMessageBatchSize": 1,
+      "autoCompleteMessages": true,
+      "maxAutoLockRenewalDuration": "00:05:00",
+      "transportType": "amqpWebSockets"
+    }
+  },
+  "functionTimeout": "00:10:00"
+}

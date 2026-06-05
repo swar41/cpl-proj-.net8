@@ -1,0 +1,191 @@
+[
+  {
+    "name": "AgentTraxFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.AgentTraxFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "agenttrax",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "ContentExtractionFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.ContentExtractionFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "content-extraction",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "RuleValidationFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.RuleValidationFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "rule-validation",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "SmartViewFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.SmartViewFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "smartview",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "SpsDocServiceFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.SpsDocServiceFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "sps-docservice",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "SpsDocumentsServiceFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.SpsDocumentsServiceFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "sps-documents-service",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "SpsGetOrderFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.SpsGetOrderFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "sps-getorder",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "SpsUpdateOrderFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.SpsUpdateOrderFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "sps-updateorder",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "SpsUpdateStatusFunction",
+    "scriptFile": "FNF.EscrowAutomation.CPL.Functions.dll",
+    "entryPoint": "FNF.EscrowAutomation.CPL.Functions.Functions.SpsUpdateStatusFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "message",
+        "direction": "In",
+        "type": "serviceBusTrigger",
+        "topicName": "sps-updatestatus",
+        "subscriptionName": "cpl-subscription",
+        "connection": "ServiceBusConnection",
+        "cardinality": "One",
+        "properties": {}
+      }
+    ]
+  }
+]

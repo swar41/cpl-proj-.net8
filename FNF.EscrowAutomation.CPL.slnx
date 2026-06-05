@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Domain/">
+    <Project Path="FNF.EscrowAutomation.CPL.Core/FNF.EscrowAutomation.CPL.Core.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="FNF.EscrowAutomation.CPL.Infrastructure/FNF.EscrowAutomation.CPL.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Persistence/">
+    <Project Path="FNF.EscrowAutomation.CPL.Persistence/FNF.EscrowAutomation.CPL.Persistence.csproj" />
+  </Folder>
+  <Project Path="FNF.EscrowAutomation.CPL.Functions/FNF.EscrowAutomation.CPL.Functions.csproj" />
+</Solution>
